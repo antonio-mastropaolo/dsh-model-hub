@@ -1,5 +1,5 @@
 #!/bin/bash
-# DSH v2 — DeepSeek Harness in a chromeless Chrome --app window (Dock launcher).
+# DSH — DeepSeek Harness in a chromeless Chrome --app window (Dock launcher).
 # Starts `dsh web` on 127.0.0.1:3080 if it is not already running, then opens the
 # window with a launch token the server ACCEPTS (dsh mints a new token on every boot,
 # so a token from an earlier boot gets 401).
